@@ -544,34 +544,16 @@
       "url": "mailto:steve@imwiththou.com"
     },
     {
-      "id": "nPR1weEMLmGu19h3to6I",
-      "platform": "LinkedIn",
-      "handle": "imwiththou",
-      "url": "https://linkedin.com/in/imwiththou"
-    },
-    {
       "id": "noA4qjD9spBghcSIcWKa",
       "platform": "Blog",
       "handle": "A space for brain dump",
       "url": "https://blog.imwiththou.com/"
     },
     {
-      "id": "vzNia9YaRaieZIYDlmK2",
-      "platform": "Mastodon",
-      "handle": "@imwiththou@c.im",
-      "url": "https://c.im/@imwiththou"
-    },
-    {
       "id": "iM21aGTRm9xf96j6v0ue",
       "platform": "Are.na",
-      "handle": "steve-w",
-      "url": "https://are.na/steve-w"
-    },
-    {
-      "id": "oQuvNpxtPMYeKcmsO56A",
-      "platform": "Figma",
       "handle": "imwiththou",
-      "url": "https://figma.com/@imwiththou"
+      "url": "https://are.na/imwiththou"
     },
     {
       "id":"3npkgatbwhpbgthvmrfm3gxj",
@@ -583,13 +565,20 @@
       "id": "oqMWTNIKagdMsogTst4X",
       "platform": "Retro",
       "handle": "@stevie",
-      "url": "https://retro.app/u/stevie"
+      "url": "https://retro.app/u/stevie",
+      "hiddenOnHomepage": true
     },
     {
       "id": "0pcApXcMIQLJbmdNDdZQ",
-      "platform":"Oku Book Club",
+      "platform":"Literal Book Club",
       "handle": "@imwiththou",
-      "url": "https://oku.club/@imwiththou"
+      "url": "https://literal.club/imwiththou"
+    },
+    {
+      "id": "letterboxd-imwiththou",
+      "platform": "Letterboxd",
+      "handle": "@imwiththou",
+      "url": "https://letterboxd.com/imwiththou/"
     }
   ],
   "allCollections": [
@@ -1124,63 +1113,7 @@
       ]
     },
     {
-      "name": "Contact",
-      "items": [
-        {
-          "id": "oqMWTNIKagdMsogTst4X",
-          "platform": "Email",
-          "handle": "steve@imwiththou.com",
-          "url": "mailto:steve@imwiththou.com"
-        },
-        {
-          "id": "nPR1weEMLmGu19h3to6I",
-          "platform": "LinkedIn",
-          "handle": "imwiththou",
-          "url": "https://linkedin.com/in/imwiththou"
-        },
-        {
-          "id": "noA4qjD9spBghcSIcWKa",
-          "platform": "Blog",
-          "handle": "A space for brain dump",
-          "url": "https://blog.imwiththou.com/"
-        },
-        {
-          "id": "vzNia9YaRaieZIYDlmK2",
-          "platform": "Mastodon",
-          "handle": "@imwiththou@c.im",
-          "url": "https://c.im/@imwiththou"
-        },
-        {
-          "id": "iM21aGTRm9xf96j6v0ue",
-          "platform": "Are.na",
-          "handle": "steve-w",
-          "url": "https://are.na/steve-w"
-        },
-        {
-          "id": "oQuvNpxtPMYeKcmsO56A",
-          "platform": "Figma",
-          "handle": "@imwiththou",
-          "url": "https://figma.com/@imwiththou"
-        },
-        {
-          "id":"3npkgatbwhpbgthvmrfm3gxj",
-          "platform": "Bluesky",
-          "handle": "@stevewang",
-          "url": "https://bsky.app/profile/stevewang.bsky.social"
-        },
-        {
-          "id": "oqMWTNIKagdMsogTst4X",
-          "platform": "Retro",
-          "handle": "@stevie",
-          "url": "https://retro.app/u/stevie"
-        },
-        {
-          "id": "0pcApXcMIQLJbmdNDdZQ",
-          "platform": "Oku Book Club",
-          "handle": "@imwiththou",
-          "url": "https://oku.club/user/imwiththou"
-        }
-      ]
+      "name": "Contact"
     }
   ]
 }

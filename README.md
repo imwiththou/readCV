@@ -83,6 +83,8 @@ Edit `public/content/profileData.json` to customize your profile information:
 }
 ```
 
+Contact links are managed in the `contact` array. Set `"hiddenOnHomepage": true` on a contact to keep its details in the data without displaying it on the homepage.
+
 ### Adding Projects
 
 Add project entries to the `projects` array in `profileData.json`:

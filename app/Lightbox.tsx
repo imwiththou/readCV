@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import Image from 'next/image';
 import { motion, AnimatePresence } from 'framer-motion';
 import useResizeObserver from "use-resize-observer";
 import ReactDOM from 'react-dom';
@@ -190,7 +191,7 @@ const LightboxImage: React.FC<LightboxImageProps> = ({
   const imageAspectRatio = media.width / media.height;
   
   let attachment = media.type === "image" ?
-    <img src={media.url}/> :
+    <Image src={media.url} alt="" width={media.width} height={media.height} sizes="100vw" /> :
     <video
       src={media.url}
       autoPlay
