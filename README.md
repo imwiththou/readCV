@@ -83,6 +83,8 @@ Edit `public/content/profileData.json` to customize your profile information:
 }
 ```
 
+Contact links are managed in the `contact` array. Set `"hiddenOnHomepage": true` on a contact to keep its details in the data without displaying it on the homepage.
+
 ### Adding Projects
 
 Add project entries to the `projects` array in `profileData.json`:
@@ -99,7 +101,7 @@ Add project entries to the `projects` array in `profileData.json`:
 
 ### Writing Content
 
-Add Markdown files to `public/content/writing/` and they'll be automatically picked up by the site.
+Add Markdown files to `public/content/writing/` to make them available at `/<filename>` (without the `.md` extension). Add an entry to the profile data if you want a link to appear on the homepage.
 
 ### Media Assets
 

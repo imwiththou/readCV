@@ -39,7 +39,10 @@ const Profile: React.FC<ProfileProps> = ({
           <section className={styles.profileSection}>
             <h3>{collection.name}</h3>
             <div className={collection.name === "Contact" ? styles.contacts : styles.experiences}>
-              {collection.items.map((experience: any, index: number) => {
+              {(collection.name === "Contact"
+                ? cv.contact.filter((contact: any) => !contact.hiddenOnHomepage)
+                : collection.items
+              ).map((experience: any, index: number) => {
 
                 if (collection.name === "Contact") {
                   return <ContactItem key={experience.url} experience={experience}/>
